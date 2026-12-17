@@ -5,7 +5,7 @@ description: Install or scaffold skills for ~/.agents/skills. Use for "add skill
 
 # add-skill
 
-`~/.agents/skills` is managed by home-manager (`~/.config/nix-darwin/skills.nix`). Every entry there is an out-of-store symlink into a live checkout. Authored and vendored single skills live in `~/co/skills` (private repo `github.com/gotcha/skills`). The pstack collection lives in `~/co/poteto-mode-port` and is **not** managed by this skill.
+`~/.agents/skills` is managed by home-manager (`~/.config/nix-darwin/skills.nix`). Every entry there is an out-of-store symlink into a live checkout. Authored and vendored single skills live in `~/co/skills` (`github.com/gotcha/skills`). The pstack collection lives in `~/co/poteto-mode-port` and is **not** managed by this skill.
 
 ## Vendor from GitHub: `add-skill <url> [rev]`
 
